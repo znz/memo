@@ -1,1 +1,1 @@
-FROM sameersbn/redmine:7.0.4
+FROM sameersbn/redmine:7.0.4-1
